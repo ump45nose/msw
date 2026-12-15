@@ -19,7 +19,7 @@ export default async function copyServiceWorker(
   )
 
   if (readFileError) {
-    throw new Error('Failed to read file.\n${readError.message}')
+    throw new Error(`Failed to read file.\n${readFileError.message}`)
   }
 
   const destFileDirectory = path.dirname(destFilePath)
